@@ -1,15 +1,15 @@
 # Nassim El Haddad
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1200&color=1AB3C2&center=true&vCenter=true&width=750&height=65&lines=Engineering+student+%40+Telecom+SudParis;AI+%7C+Machine+Learning+%7C+Deep+Learning;Software+Engineering+%7C+Networks+%7C+Cybersecurity" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=3000&pause=1200&color=1AB3C2&center=true&vCenter=true&width=750&height=65&lines=Engineering+student+%40+Telecom+SudParis;AI+%7C+Machine+Learning+%7C+Deep+Learning;Software+Engineering+%7C+Networks+%7C+Cybersecurity" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="190" alt="Coding animation">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="180" alt="Coding animation">
 </p>
 
 <p align="center">
-  <a href="https://nassimeh.github.io">
+  <a href="https://nassimelh.me/">
     <img src="https://img.shields.io/badge/Portfolio-Visit-1AB3C2?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio">
   </a>
   <a href="https://www.linkedin.com/in/nassim-elhaddad/">
@@ -26,13 +26,13 @@
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
 Hi! I'm **Nassim El Haddad**, an engineering student at **Télécom SudParis (Institut Polytechnique de Paris)**, currently completing my final year of engineering studies.
 
-I'm also an apprentice engineer at **Siemens Mobility**, where I work on industrial and railway systems.
+I'm also an apprentice engineer at **Siemens Mobility**, working on industrial railway systems, software engineering and cybersecurity.
 
-My main technical interests revolve around:
+My main technical interests include:
 
 - **Artificial Intelligence:** Machine Learning, Deep Learning, NLP and Graph Learning.
 - **Software Engineering:** Python, C++, JavaScript and full-stack development.
@@ -46,12 +46,19 @@ Beyond engineering, I'm interested in music composition, video games, web design
 
 ## Professional Experience
 
+<p align="center">
+  <a href="https://www.siemens.com/">
+    <img src="https://img.shields.io/badge/SIEMENS-009999?style=for-the-badge&logo=siemens&logoColor=white" alt="Siemens">
+  </a>
+</p>
+
 ### Siemens Mobility
 **Apprentice Engineer | September 2024 – September 2027**
 
 Working on cybersecurity, software engineering and infrastructure projects for industrial railway systems.
 
 Key contributions:
+
 - Conducting security assessments, penetration tests and automated security validation on more than 10 railway systems.
 - Developing Python tools to automate security testing and improve validation processes.
 - Contributing to the migration of legacy virtual machines from VMware to Proxmox.
@@ -59,6 +66,12 @@ Key contributions:
 - Refactoring legacy Perl code into Python in a large-scale railway simulation environment.
 - Developing Power BI dashboards for security compliance, reporting and project monitoring.
 - Exploring AI-assisted tools and automation for engineering workflows.
+
+<p align="center">
+  <a href="https://www.netopsia.com/">
+    <img src="https://img.shields.io/badge/NETOPSIA-IT%20%26%20NETWORKS-1AB3C2?style=for-the-badge" alt="NetOpsia">
+  </a>
+</p>
 
 ### NetOpsia
 **IT & Network Intern**
@@ -70,12 +83,22 @@ Key contributions:
 
 ## Education
 
+<p align="center">
+  <a href="https://www.telecom-sudparis.eu/">
+    <img src="https://img.shields.io/badge/T%C3%A9l%C3%A9com%20SudParis-Engineering%20School-1AB3C2?style=for-the-badge&logo=academia&logoColor=white" alt="Télécom SudParis">
+  </a>
+  <a href="https://www.ip-paris.fr/">
+    <img src="https://img.shields.io/badge/Institut%20Polytechnique%20de%20Paris-IP%20Paris-003B71?style=for-the-badge&logo=academia&logoColor=white" alt="Institut Polytechnique de Paris">
+  </a>
+</p>
+
 ### Télécom SudParis
-**Engineering Degree – Institut Polytechnique de Paris | 2024 – 2027**
+**Engineering Degree | 2024 – 2027**
 
 Final-year engineering student, specializing in Artificial Intelligence, with a background in computer science, networks and cybersecurity.
 
 Relevant topics:
+
 - Artificial Intelligence and Machine Learning.
 - Deep Learning and data science.
 - Computer networks and telecommunications.
@@ -83,17 +106,29 @@ Relevant topics:
 - Distributed web architectures.
 - IoT and Big Data.
 
+<p align="center">
+  <a href="https://www.yonsei.ac.kr/">
+    <img src="https://img.shields.io/badge/YONSEI%20UNIVERSITY-International%20Summer%20School-004B8D?style=for-the-badge&logo=academia&logoColor=white" alt="Yonsei University">
+  </a>
+</p>
+
 ### Yonsei University
 **International Summer School | Seoul, South Korea | 2026**
 
 International academic experience, with courses and collaboration in a multicultural environment.
+
+<p align="center">
+  <a href="https://www.u-pec.fr/">
+    <img src="https://img.shields.io/badge/UPEC-Universit%C3%A9%20Paris--Est%20Cr%C3%A9teil-8A1538?style=for-the-badge&logo=academia&logoColor=white" alt="UPEC">
+  </a>
+</p>
 
 ### Université Paris-Est Créteil (UPEC)
 **Bachelor of Technology in Computer Science (BUT Informatique) | 2021 – 2024**
 
 Three-year undergraduate degree in computer science, covering software development, databases, networks and information systems.
 
-## Featured Projects
+## Projects
 
 ### MonChauffeurVIP
 **Mobile Application | React Native, Expo, Supabase**
@@ -128,17 +163,31 @@ A project focused on reporting and visualizing territorial incidents in Mauritiu
 **Python, Scikit-learn, TensorFlow, PyTorch**
 
 Exploring applied AI through projects involving:
+
 - Supervised learning and predictive modeling.
 - Classification of buildings according to potential risks.
 - Data processing and feature engineering.
 - Machine Learning applications for real-world problems.
 
+### Duolingo de la Tech
+**Mobile Application | React Native, Expo**
+
+A mobile learning application focused on interactive technology courses and quizzes.
+
+- Gamified learning experience.
+- Interactive learning paths.
+- Technology-focused educational content.
+
+### Kalio
+**Water Quality Application**
+
+An application focused on evaluating water quality using public data from Hub'Eau and BAN.
+
 ### Other Projects
 
-- **Duolingo de la Tech:** Mobile learning application focused on interactive technology courses and quizzes.
-- **Kalio:** Water quality scoring application using public water data.
 - **CVision:** AI-based CV analysis and evaluation tool.
 - **Web Development:** Personal projects, showcase websites and full-stack applications.
+- **Automation:** Python scripts, infrastructure tools and technical utilities.
 
 More projects are available on my [GitHub profile](https://github.com/NassimEH).
 
@@ -146,55 +195,67 @@ More projects are available on my [GitHub profile](https://github.com/NassimEH).
 
 ### Artificial Intelligence & Data Science
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv" alt="AI technologies">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv&theme=dark" alt="AI technologies">
 </p>
 
-Machine Learning, Deep Learning, NLP, Scikit-learn, data analysis, supervised learning and predictive modeling.
+<p align="center">
+  Machine Learning · Deep Learning · NLP · Scikit-learn · Predictive Modeling · Data Analysis
+</p>
 
 ### Programming & Software Engineering
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts,nodejs" alt="Programming technologies">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts,nodejs&theme=dark" alt="Programming technologies">
 </p>
 
-Python, C, C++, Java, JavaScript, TypeScript, Bash, Perl and SQL.
+<p align="center">
+  Python · C · C++ · Java · JavaScript · TypeScript · Bash · Perl · SQL
+</p>
 
 ### Web & Mobile Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,html,css,tailwind,figma,php,django" alt="Web technologies">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,html,css,tailwind,figma,php,django&theme=dark" alt="Web technologies">
 </p>
 
-React, React Native, Expo, Next.js, Node.js, Django, PHP, HTML, CSS and UI/UX design.
+<p align="center">
+  React · React Native · Expo · Next.js · Node.js · Django · PHP · HTML · CSS · UI/UX
+</p>
 
 ### Networks & Cybersecurity
 
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,kali,bash,powershell,wireshark" alt="Networks and security technologies">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,kali,bash,powershell,wireshark&theme=dark" alt="Networks and security technologies">
 </p>
 
-TCP/IP, DNS, VLAN, VPN, SDN, penetration testing, security audits, system hardening, network troubleshooting and infrastructure security.
+<p align="center">
+  TCP/IP · DNS · VLAN · VPN · SDN · Penetration Testing · Security Audits · System Hardening
+</p>
 
 ### DevOps, Cloud & Infrastructure
 
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,git,github,linux,ansible" alt="DevOps technologies">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,git,github,linux,ansible&theme=dark" alt="DevOps technologies">
 </p>
 
-Docker, Kubernetes, CI/CD, Git, GitHub, Linux, virtualization, Proxmox and cloud infrastructure.
+<p align="center">
+  Docker · Kubernetes · CI/CD · Git · GitHub · Linux · Proxmox · Virtualization · Cloud
+</p>
 
 ### Databases & Business Intelligence
 
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase" alt="Database technologies">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase&theme=dark" alt="Database technologies">
 </p>
 
-PostgreSQL, MySQL, MongoDB, Supabase, SQL and Power BI.
+<p align="center">
+  PostgreSQL · MySQL · MongoDB · Supabase · SQL · Power BI
+</p>
 
 ---
 
-## GitHub Statistics
+## 📊 GitHub Statistics
 
 <p align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=nassimeh&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=1AB3C2&bg_color=0d1117&title_color=1AB3C2&icon_color=1AB3C2" alt="GitHub statistics">
@@ -212,7 +273,7 @@ PostgreSQL, MySQL, MongoDB, Supabase, SQL and Power BI.
 ## GitHub Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=nassimeh&theme=onedark&no-frame=true&no-bg=true&margin-w=4&column=4&title=Stars,Commits,Repositories,PullRequest,Issues,Followers" alt="GitHub trophies">
+  <img src="https://github-trophies.vercel.app/?username=nassimeh&theme=darkhub&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub trophies">
 </p>
 
 ---
@@ -229,11 +290,11 @@ Outside my engineering activities, I enjoy:
 
 I also enjoy collaborating with people from different backgrounds and exploring opportunities in international environments.
 
-## Contact
+## 📬 Contact
 
 <p align="center">
-  <a href="https://nassimeh.github.io">
-    <img src="https://img.shields.io/badge/Website-1AB3C2?style=for-the-badge&logo=firefox&logoColor=white" alt="Website">
+  <a href="https://nassimelh.me/">
+    <img src="https://img.shields.io/badge/Portfolio-1AB3C2?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio">
   </a>
   <a href="https://www.linkedin.com/in/nassim-elhaddad/">
     <img src="https://img.shields.io/badge/LinkedIn-1AB3C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
