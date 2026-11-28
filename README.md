@@ -1,185 +1,252 @@
-<h1 align="center">Salut, moi c'est Nassim 👋</h1>
+# Nassim El Haddad
+
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=1AB3C2&center=true&vCenter=true&width=500&lines=Ing%C3%A9nieur+informatique;Passion+pour+la+cyber+l'IA+et+le+dev+web;Creatif+%F0%9F%8E%A8%2C+tech+%F0%9F%A7%AA%2C+musique+%F0%9F%92%AA" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1200&color=1AB3C2&center=true&vCenter=true&width=750&height=65&lines=Engineering+student+%40+Telecom+SudParis;AI+%7C+Machine+Learning+%7C+Deep+Learning;Software+Engineering+%7C+Networks+%7C+Cybersecurity" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="200" alt="code gif">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="190" alt="Coding animation">
 </p>
 
-<div align="center">
-  
-  ![Profile Views](https://komarev.com/ghpvc/?username=nassimeh&color=1AB3C2&style=for-the-badge&label=PROFILE+VIEWS)
-  
+<p align="center">
+  <a href="https://nassimeh.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-1AB3C2?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio">
+  </a>
   <a href="https://www.linkedin.com/in/nassim-elhaddad/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-1AB3C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-1AB3C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="mailto:elhaddad.nassimpro@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-1AB3C2?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Contact-1AB3C2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
-  <a href="https://nassimeh.github.io/portfolio-nassim-elhaddad">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-1AB3C2?style=for-the-badge&logo=firefox&logoColor=white" />
-  </a>
-  
-</div>
-
----
-
-## 👤 À propos de moi
-
-Bienvenue sur mon profil GitHub !  
-Je suis **Nassim EL HADDAD**, **ingénieur informatique** à **Télécom SudParis** (Institut Polytechnique de Paris), spécialisation **Informatique et Réseaux** et actuellement alternant chez Siemens France.
-
-🎓 Ancien étudiant du **BUT Informatique** de l'Université Paris-Est Créteil  
-
-Je suis passionné par :
-- La programmation et l'informatique
-- Les jeux vidéos
-- La création de sites web
-- Le design et les expériences utilisateur
-- La composition musicale et la musique de manière générale
-- La musculation et la discipline sportive
-
----
-
-## 📊 Mes statistiques GitHub
-
-<div align="center">
-  
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=nassimeh&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=1AB3C2&bg_color=0d1117&title_color=1AB3C2&icon_color=1AB3C2"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nassimeh&layout=compact&langs_count=8&theme=tokyonight&border_color=1AB3C2&bg_color=0d1117&title_color=1AB3C2"/>
-  
-  <br/>
-  
-  <img src="https://streak-stats.demolab.com/?user=nassimeh&theme=tokyonight&border=1AB3C2&background=0d1117&stroke=1AB3C2&ring=1AB3C2&fire=1AB3C2&currStreakLabel=1AB3C2" alt="GitHub Streak"/>
-  
-  <br/>
-  
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nassimeh&custom_title=Activité%20des%2012%20derniers%20mois&bg_color=0d1117&color=1AB3C2&line=1AB3C2&point=1AB3C2&area=true&hide_border=true" width="100%"/>
-  
-</div>
-
----
-
-## 💼 Expérience professionnelle 
-
-<div align="center">
-
-```text
-🏢 Siemens France - Alternance
-   └── Tests et audits cybersécurité
-   └── Développement dashboard Power BI
-   └── Programmation
-
-🏢 Netopsia - Stage
-   └── Tests et audits cybersécurité
-   └── Refonte du site web de l'entreprise
-   └── Programmation
-
-```
-## 💼 Parcours scolaire
-
-```text
-🎓 Télécom SudParis (Institut Polytechnique de Paris) - Diplôme d'ingénieur
-   └── Projets scolaire
-   └── Informatique et Réseaux
-
-🎓 Université Paris-Est Créteil - BUT Informatique
-   └── Projets scolaire
-   └── Informatique et Réseaux
-```
-
-</div>
-
-## 🖥️ Projets techniques
-
-### Programmation
-
-- Scripts cybersécurité : générateur de mot de passe sécurisé, vérificateur de robustesse
-- Tests et audits de sécurité chez Siemens
-- Automatisation de tâches via Python et PowerShell
-
-### Développement Web
-
-- App web de roadmap interne Siemens
-- Sites vitrines freelance 
-- Mon portfolio : [nassimeh.github.io/portfolio-nassim-elhaddad](https://nassimeh.github.io/portfolio-nassim-elhaddad)
-
-### Data / BI
-
-- Dashboard Power BI pour pilotage du programme TRACY
-- Automatisation de rapports & extraction de KPI
-- Intégration de reporting sécurité
-
-### IA
-
-- Certifications en IA (modèles, prompts, éthique)
-- Création de CVision, un outil d’évaluation de CV basé sur l’IA
-
----
-
-## 🧠 Compétences
-
-<div align="center">
-
-### Frontend & Design
-<img src="https://skillicons.dev/icons?i=react,vue,js,html,css,figma,blender" />
-
-### Backend & Frameworks
-<img src="https://skillicons.dev/icons?i=python,java,c,flask,django,nodejs" />
-
-### Databases
-<img src="https://skillicons.dev/icons?i=mongodb,postgresql,mysql" />
-
-### DevOps & Cloud
-<img src="https://skillicons.dev/icons?i=docker,aws,gcp,kubernetes,git,github" />
-
-### Tools & Software
-<img src="https://skillicons.dev/icons?i=vscode,linux,powershell,arduino" />
-
-</div>
-
----
-
-## 🏆 Réalisations GitHub
-
-<div align="center">
-  
-  ![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=nassimeh&theme=onedark&no-frame=false&no-bg=true&margin-w=4&column=3&title=Stars,Commits,Repositories,PullRequest,Issues,Followers)
-  
-</div>
-
----
-
-## 📫 Me contacter
-
-📧 Mail pro : [elhaddad.nassimpro@gmail.com](mailto:elhaddad.nassimpro@gmail.com)  
-🔗 LinkedIn : [linkedin.com/in/nassim-elhaddad](https://www.linkedin.com/in/nassim-elhaddad/)  
-🌐 Portfolio : [nassimeh.github.io/portfolio-nassim-elhaddad](https://nassimeh.github.io/portfolio-nassim-elhaddad/)
-
----
-
-## 🧭 Ce que j'apporte
-
-- Curiosité technique et force de proposition
-- Culture cybersécurité et organisation agile
-- Créativité au service de la technique
-- Travail d'équipe, rigueur et motivation
-
----
-
-<details>
-<summary>🇬🇧 English version (click to expand)</summary>
-
-Hi there! I'm **Nassim EL HADDAD**, a French computer engineer at **Télécom SudParis** (IP Paris), with a strong interest in **cybersecurity, AI, and web development**.
-
-I also love creating **games**, composing **music**, and lifting weights 💪.  
-Check my portfolio 👉 [nassimeh.github.io/portfolio-nassim-elhaddad](https://nassimeh.github.io/portfolio-nassim-elhaddad)
-
-</details>
-
----
+</p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1AB3C2,100:0088FF&height=120&section=footer&text=Merci%20de%20votre%20visite%20!&fontColor=ffffff&fontSize=20" />
+  <img src="https://komarev.com/ghpvc/?username=nassimeh&color=1AB3C2&style=flat-square&label=PROFILE+VIEWS" alt="Profile views">
+</p>
+
+---
+
+## About Me
+
+Hi! I'm **Nassim El Haddad**, an engineering student at **Télécom SudParis (Institut Polytechnique de Paris)**, currently completing my final year of engineering studies.
+
+I'm also an apprentice engineer at **Siemens Mobility**, where I work on industrial and railway systems.
+
+My main technical interests revolve around:
+
+- **Artificial Intelligence:** Machine Learning, Deep Learning, NLP and Graph Learning.
+- **Software Engineering:** Python, C++, JavaScript and full-stack development.
+- **Networks & Telecommunications:** Network architectures, SDN, distributed systems and infrastructure.
+- **Cybersecurity:** Security assessments, penetration testing, automation and system hardening.
+- **DevOps & Cloud:** Docker, Kubernetes, CI/CD and Linux infrastructure.
+
+I enjoy building software products, exploring new technologies and turning technical ideas into practical applications.
+
+Beyond engineering, I'm interested in music composition, video games, web design, fitness and entrepreneurship.
+
+## Professional Experience
+
+### Siemens Mobility
+**Apprentice Engineer | September 2024 – September 2027**
+
+Working on cybersecurity, software engineering and infrastructure projects for industrial railway systems.
+
+Key contributions:
+- Conducting security assessments, penetration tests and automated security validation on more than 10 railway systems.
+- Developing Python tools to automate security testing and improve validation processes.
+- Contributing to the migration of legacy virtual machines from VMware to Proxmox.
+- Working on network infrastructure, VLANs, virtualization and Linux environments.
+- Refactoring legacy Perl code into Python in a large-scale railway simulation environment.
+- Developing Power BI dashboards for security compliance, reporting and project monitoring.
+- Exploring AI-assisted tools and automation for engineering workflows.
+
+### NetOpsia
+**IT & Network Intern**
+
+- Network infrastructure administration and troubleshooting.
+- Cybersecurity assessments and technical audits.
+- Website redesign and web development.
+- Automation and scripting.
+
+## Education
+
+### Télécom SudParis
+**Engineering Degree – Institut Polytechnique de Paris | 2024 – 2027**
+
+Final-year engineering student, specializing in Artificial Intelligence, with a background in computer science, networks and cybersecurity.
+
+Relevant topics:
+- Artificial Intelligence and Machine Learning.
+- Deep Learning and data science.
+- Computer networks and telecommunications.
+- Software-defined networking (SDN).
+- Distributed web architectures.
+- IoT and Big Data.
+
+### Yonsei University
+**International Summer School | Seoul, South Korea | 2026**
+
+International academic experience, with courses and collaboration in a multicultural environment.
+
+### Université Paris-Est Créteil (UPEC)
+**Bachelor of Technology in Computer Science (BUT Informatique) | 2021 – 2024**
+
+Three-year undergraduate degree in computer science, covering software development, databases, networks and information systems.
+
+## Featured Projects
+
+### MonChauffeurVIP
+**Mobile Application | React Native, Expo, Supabase**
+
+A VTC booking application available on iOS and Android.
+
+- Development of a complete mobile application.
+- Integration with Supabase for backend services.
+- Address search, booking history and favorites.
+- Accessibility improvements and native iOS integrations.
+- More than 150 users.
+
+[App Store](https://apps.apple.com/fr/app/monchauffeurvip/id6756851845)
+
+### CineSwap
+**Web Application**
+
+A project focused on discovering and exchanging cinema-related content.
+
+[Visit CineSwap](https://cineswap.nassimelh.me/)
+
+### GeoMaurice
+**Mobile Application | React Native, Expo**
+
+A project focused on reporting and visualizing territorial incidents in Mauritius.
+
+- Technical leadership of a team of 7 developers.
+- Mobile application development.
+- Project coordination and communication with stakeholders.
+
+### AI & Machine Learning
+**Python, Scikit-learn, TensorFlow, PyTorch**
+
+Exploring applied AI through projects involving:
+- Supervised learning and predictive modeling.
+- Classification of buildings according to potential risks.
+- Data processing and feature engineering.
+- Machine Learning applications for real-world problems.
+
+### Other Projects
+
+- **Duolingo de la Tech:** Mobile learning application focused on interactive technology courses and quizzes.
+- **Kalio:** Water quality scoring application using public water data.
+- **CVision:** AI-based CV analysis and evaluation tool.
+- **Web Development:** Personal projects, showcase websites and full-stack applications.
+
+More projects are available on my [GitHub profile](https://github.com/NassimEH).
+
+## Technical Skills
+
+### Artificial Intelligence & Data Science
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv" alt="AI technologies">
+</p>
+
+Machine Learning, Deep Learning, NLP, Scikit-learn, data analysis, supervised learning and predictive modeling.
+
+### Programming & Software Engineering
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts,nodejs" alt="Programming technologies">
+</p>
+
+Python, C, C++, Java, JavaScript, TypeScript, Bash, Perl and SQL.
+
+### Web & Mobile Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,html,css,tailwind,figma,php,django" alt="Web technologies">
+</p>
+
+React, React Native, Expo, Next.js, Node.js, Django, PHP, HTML, CSS and UI/UX design.
+
+### Networks & Cybersecurity
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,kali,bash,powershell,wireshark" alt="Networks and security technologies">
+</p>
+
+TCP/IP, DNS, VLAN, VPN, SDN, penetration testing, security audits, system hardening, network troubleshooting and infrastructure security.
+
+### DevOps, Cloud & Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,git,github,linux,ansible" alt="DevOps technologies">
+</p>
+
+Docker, Kubernetes, CI/CD, Git, GitHub, Linux, virtualization, Proxmox and cloud infrastructure.
+
+### Databases & Business Intelligence
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase" alt="Database technologies">
+</p>
+
+PostgreSQL, MySQL, MongoDB, Supabase, SQL and Power BI.
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=nassimeh&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=1AB3C2&bg_color=0d1117&title_color=1AB3C2&icon_color=1AB3C2" alt="GitHub statistics">
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nassimeh&layout=compact&langs_count=8&theme=tokyonight&border_color=1AB3C2&bg_color=0d1117&title_color=1AB3C2" alt="Most used languages">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=nassimeh&theme=tokyonight&border=1AB3C2&background=0d1117&stroke=1AB3C2&ring=1AB3C2&fire=1AB3C2&currStreakLabel=1AB3C2" alt="GitHub contribution streak">
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nassimeh&custom_title=GitHub%20Activity&bg_color=0d1117&color=1AB3C2&line=1AB3C2&point=1AB3C2&area=true&hide_border=true" alt="GitHub activity graph">
+</p>
+
+## GitHub Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=nassimeh&theme=onedark&no-frame=true&no-bg=true&margin-w=4&column=4&title=Stars,Commits,Repositories,PullRequest,Issues,Followers" alt="GitHub trophies">
+</p>
+
+---
+
+## Beyond Technology
+
+Outside my engineering activities, I enjoy:
+
+- Music composition and sound design.
+- Video games and game-related technologies.
+- Web design and creative projects.
+- Strength training and boxing.
+- Discovering new cultures and travelling.
+
+I also enjoy collaborating with people from different backgrounds and exploring opportunities in international environments.
+
+## Contact
+
+<p align="center">
+  <a href="https://nassimeh.github.io">
+    <img src="https://img.shields.io/badge/Website-1AB3C2?style=for-the-badge&logo=firefox&logoColor=white" alt="Website">
+  </a>
+  <a href="https://www.linkedin.com/in/nassim-elhaddad/">
+    <img src="https://img.shields.io/badge/LinkedIn-1AB3C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:elhaddad.nassimpro@gmail.com">
+    <img src="https://img.shields.io/badge/Email-1AB3C2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+</p>
+
+<p align="center">
+  <i>Building, learning and exploring the intersection of AI and software engineering.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1AB3C2,100:0088FF&height=120&section=footer" alt="Footer">
 </p>
