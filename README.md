@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nassimeh&color=1AB3C2&style=flat-square&label=PROFILE+VIEWS" alt="Profile views">
+  <img src="https://komarev.com/ghpvc/?username=NassimEH&color=1AB3C2&style=flat-square&label=PROFILE+VIEWS" alt="Profile views">
 </p>
 
 ---
@@ -258,22 +258,26 @@ More projects are available on my [GitHub profile](https://github.com/NassimEH).
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=nassimeh&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=1AB3C2&bg_color=0d1117&title_color=1AB3C2&icon_color=1AB3C2" alt="GitHub statistics">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nassimeh&layout=compact&langs_count=8&theme=tokyonight&border_color=1AB3C2&bg_color=0d1117&title_color=1AB3C2" alt="Most used languages">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=NassimEH&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=1AB3C2&bg_color=0d1117&title_color=1AB3C2&icon_color=1AB3C2" alt="GitHub statistics">
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NassimEH&layout=compact&langs_count=8&theme=tokyonight&border_color=1AB3C2&bg_color=0d1117&title_color=1AB3C2" alt="Most used languages">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=nassimeh&theme=tokyonight&border=1AB3C2&background=0d1117&stroke=1AB3C2&ring=1AB3C2&fire=1AB3C2&currStreakLabel=1AB3C2" alt="GitHub contribution streak">
+  <img src="https://streak-stats.demolab.com/?user=NassimEH&theme=tokyonight&border=1AB3C2&background=0d1117&stroke=1AB3C2&ring=1AB3C2&fire=1AB3C2&currStreakLabel=1AB3C2" alt="GitHub contribution streak">
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nassimeh&custom_title=GitHub%20Activity&bg_color=0d1117&color=1AB3C2&line=1AB3C2&point=1AB3C2&area=true&hide_border=true" alt="GitHub activity graph">
+  <img
+    width="100%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=NassimEH&theme=tokyo-night&hide_border=true&area=true&custom_title=GitHub%20Activity"
+    alt="GitHub Activity Graph"
+  >
 </p>
 
 ## GitHub Achievements
 
 <p align="center">
-  <img src="https://github-trophies.vercel.app/?username=nassimeh&theme=darkhub&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub trophies">
+  <img src="https://github-trophies.vercel.app/?username=NassimEH&theme=darkhub&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub trophies">
 </p>
 
 ---
